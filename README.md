@@ -1,0 +1,29 @@
+# Portafolio de Guillermo Aguilar Santiago
+
+Página estática en HTML, CSS y JavaScript. No necesita instalar dependencias ni compilar.
+
+## Ver en tu computadora
+
+Abre `index.html` con doble clic. También funciona con la extensión Live Server de VS Code, pero hay que recargar a mano: la política de seguridad bloquea el código que Live Server agrega para recargar solo.
+
+## Publicar en GitHub Pages
+
+1. Sube estos archivos a un repositorio, con `index.html` en la raíz.
+2. En el repositorio: Settings > Pages > Deploy from a branch.
+3. Elige la rama `main` y la carpeta `/ (root)`, y guarda.
+
+## Archivos
+
+- `index.html`: textos, secciones e ilustraciones SVG
+- `css/styles.css`: colores, diseño y animaciones
+- `img/`: ícono de la pestaña y del celular
+- `js/main.js`: bot, menú flotante, botón de copiar y activación de animaciones
+
+## Cambios comunes
+
+- **Colores:** variables al inicio de `css/styles.css`. El primer bloque es el modo claro y el que sigue, el oscuro.
+- **Número de WhatsApp:** busca `2206431086` y `220 643 1086` en `index.html` y `js/main.js`. En los enlaces lleva el 52 al inicio.
+- **Preguntas del bot:** arreglo `steps` en `js/main.js`.
+- **Agregar algo de otro sitio** (mapa, video, analítica): hay que permitirlo en `Content-Security-Policy`, al inicio de `index.html`.
+
+Las letras (Unbounded y Onest) se cargan de Google Fonts, así que necesitan internet.

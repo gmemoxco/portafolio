@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Seguridad: solo corre el código de este sitio. Nada de scripts, marcos, envíos ni conexiones de otros. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Guillermo Aguilar Santiago</title>
+    <meta
+      name="description"
+      content="Desarrollador web fullstack en Oaxaca. Páginas web, sistemas web y bots con inteligencia artificial para WhatsApp y Telegram."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#ffb52e" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#4a0b2a" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="img/icono-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="img/icono.svg" sizes="any" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/icono-180.png" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@500;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="menu" id="menu">
+      <div class="wrap">
+        <nav aria-label="Principal">
+          <a class="name" href="#" aria-label="Guillermo Aguilar, volver al inicio"><b>Guillermo Aguilar</b></a>
+          <div>
+            <i class="mark" aria-hidden="true"></i>
+            <a class="up" href="#" aria-label="Volver al inicio"
+              ><svg width="30" height="30" viewBox="0 0 42 42" aria-hidden="true">
+                <circle cx="21" cy="21" r="21" fill="#c4124a" />
+                <path d="M9 29h4v-4h4v-4h4v-4h4v-5h8v12h-6v-5" fill="none" stroke="#fff6ea" stroke-width="3" /></svg
+            ></a>
+            <a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a
+            ><a href="#proceso">Cómo trabajo</a><a href="#contacto">Contacto</a>
+          </div>
+        </nav>
+      </div>
+    </div>
+    <header class="hero anim in">
+      <svg class="scene" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <circle class="s" cx="930" cy="330" r="250" fill="var(--sun)" />
+        <g class="px">
+          <rect x="640" y="520" width="14" height="14" />
+          <rect x="742" y="470" width="10" height="10" style="animation-delay: 1.4s" />
+          <rect x="836" y="440" width="16" height="16" style="animation-delay: 3.1s" />
+          <rect x="1150" y="500" width="12" height="12" style="animation-delay: 0.7s" />
+          <rect x="1262" y="470" width="16" height="16" style="animation-delay: 4.2s" />
+          <rect x="1350" y="440" width="11" height="11" style="animation-delay: 2.3s" />
+          <rect x="560" y="560" width="10" height="10" style="animation-delay: 5.2s" />
+          <rect x="60" y="560" width="12" height="12" style="animation-delay: 3.7s" />
+        </g>
+        <path
+          class="a"
+          fill="var(--m1)"
+          d="M0 760V560H70V530H140V500H210V470H350V500H420V530H490V560H620V530H680V500H740V470H800V440H980V470H1040V500H1100V530H1170V500H1240V470H1300V440H1440V760Z"
+        />
+        <g class="b">
+          <path
+            fill="var(--m2)"
+            d="M0 760V650H110V622H170V594H230V566H290V538H470V566H530V594H590V622H650V650H1010V622H1080V594H1150V566H1220V538H1370V566H1440V760Z"
+          />
+          <path
+            fill="#0000001f"
+            d="M400 538H470V566H530V594H590V622H650V650H400ZM1310 538H1370V566H1440V650H1310Z"
+          />
+          <path
+            fill="var(--sun)"
+            opacity=".75"
+            d="M345 566h50v14h-50zm-8 28h66v14h-66zm-8 28h82v14h-82zm-8 28h98v14h-98z"
+          />
+        </g>
+        <path fill="var(--m3)" d="M0 760V704H260V690H700V712H980V696H1440V760Z" />
+      </svg>
+      <div class="wrap">
+        <div class="top">
+          <div class="say">
+            <h1>Páginas, sistemas y bots con inteligencia artificial</h1>
+            <p>
+              Soy Guillermo Aguilar Santiago, desarrollador web fullstack en Oaxaca de Juárez. Construyo tu
+              proyecto completo, desde lo que se ve hasta lo que lo hace funcionar, y me adapto a tu
+              presupuesto.
+            </p>
+            <a
+              class="btn"
+              target="_blank"
+              rel="noopener"
+              href="https://wa.me/522206431086?text=Hola%20Guillermo%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20de%20un%20proyecto."
+              >Escríbeme por WhatsApp</a
+            >
+          </div>
+          <div class="phone">
+            <div class="scr">
+              <div class="bar">
+                <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+                  <circle cx="21" cy="21" r="21" fill="#ffb52e" />
+                  <path
+                    d="M9 29h4v-4h4v-4h4v-4h4v-5h8v12h-6v-5"
+                    fill="none"
+                    stroke="#3b0820"
+                    stroke-width="3"
+                  />
+                </svg>
+                <div><b>Bot de Guillermo</b><small>Asistente virtual</small></div>
+              </div>
+              <div class="log" id="log" aria-live="polite" tabindex="0" aria-label="Conversación">
+                <!-- prettier-ignore -->
+              <p>¡Hola! 👋 Soy el bot de Guillermo.<br>Te hago unas preguntas rápidas y te paso con él.</p>
+                <p>Para empezar, ¿cómo te llamas?</p>
+              </div>
+              <div class="ops" id="ops"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="sec vow anim" id="compromiso">
+      <div class="wrap top2">
+        <svg
+          class="seal"
+          viewBox="0 0 400 400"
+          role="img"
+          aria-label="Emblema de Guillermo Aguilar: honestidad, transparencia, eficiencia y compromiso"
+        >
+          <defs>
+            <path id="arc" d="M200 200m-157 0a157 157 0 1 1 314 0a157 157 0 1 1-314 0" />
+            <clipPath id="disc"><circle cx="200" cy="200" r="126" /></clipPath>
+          </defs>
+          <circle cx="200" cy="200" r="196" fill="#ffb52e" />
+          <g class="ring">
+            <text
+              fill="#3b0820"
+              font-family="Unbounded,sans-serif"
+              font-weight="700"
+              font-size="27.5"
+              textLength="978"
+            >
+              <textPath href="#arc">Honestidad ◆ Transparencia ◆ Eficiencia ◆ Compromiso ◆</textPath>
+            </text>
+          </g>
+          <g clip-path="url(#disc)">
+            <circle cx="200" cy="200" r="126" fill="#3b0820" />
+            <circle cx="200" cy="196" r="84" fill="#ff9440" />
+            <g class="stair">
+              <path d="M60 340V286H96V264H120V242H144V220H256V242H280V264H304V286H340V340Z" fill="#c4124a" />
+              <path d="M200 220H256V242H280V264H304V286H340V340H200Z" fill="#960a37" />
+            </g>
+            <text
+              x="200"
+              y="204"
+              text-anchor="middle"
+              font-family="Unbounded,sans-serif"
+              font-weight="700"
+              font-size="70"
+              fill="#fff6ea"
+            >
+              GA
+            </text>
+          </g>
+          <circle cx="200" cy="200" r="126" fill="none" stroke="#3b0820" stroke-width="5" />
+        </svg>
+        <div>
+          <h2 class="vr">Tu idea, tu presupuesto, cuentas claras</h2>
+          <dl>
+            <div class="vr" style="animation-delay: 0.12s">
+              <dt>Me adapto a tu presupuesto</dt>
+              <dd>
+                Dime cuánto puedes invertir y te propongo qué se puede hacer con eso. Podemos empezar por lo
+                esencial y crecer después.
+              </dd>
+            </div>
+            <div class="vr" style="animation-delay: 0.24s">
+              <dt>Honestidad</dt>
+              <dd>Si algo no te conviene o no lo necesitas, te lo digo antes de cobrarte.</dd>
+            </div>
+            <div class="vr" style="animation-delay: 0.36s">
+              <dt>Transparencia</dt>
+              <dd>Sabes qué incluye tu proyecto, cuánto cuesta y cómo va avanzando.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="sec" id="servicios">
+        <div class="wrap">
+          <div class="head">
+            <h2>Lo que puedo construir para ti</h2>
+            <p>Las pantallas son ejemplos ilustrativos. La tuya se diseña con tu marca y tu contenido.</p>
+          </div>
+          <article class="job anim">
+            <div class="txt">
+              <h3>Páginas web</h3>
+              <p>
+                Un sitio claro para presentar tu negocio, mostrar lo que vendes y recibir mensajes. Se adapta
+                a celular, tableta y computadora.
+              </p>
+            </div>
+            <svg
+              viewBox="0 0 640 400"
+              preserveAspectRatio="xMinYMin slice"
+              role="img"
+              aria-label="Ejemplo de página web de una cafetería"
+            >
+              <rect x="58" y="62" width="620" height="380" rx="20" fill="#7d0a30" />
+              <rect x="40" y="46" width="620" height="380" rx="20" fill="#fff6ea" />
+              <path d="M40 90V66a20 20 0 0 1 20-20H660V90Z" fill="#ffd9a0" />
+              <g fill="#c4124a">
+                <circle cx="66" cy="68" r="6" />
+                <circle cx="86" cy="68" r="6" />
+                <circle cx="106" cy="68" r="6" />
+              </g>
+              <g font-family="Unbounded,sans-serif" fill="#3b0820">
+                <text x="70" y="172" font-size="28">Café recién</text>
+                <text x="70" y="208" font-size="28">tostado</text>
+              </g>
+              <rect x="70" y="236" width="190" height="9" rx="4" fill="#dcb7a5" />
+              <rect x="70" y="256" width="150" height="9" rx="4" fill="#dcb7a5" />
+              <rect x="70" y="288" width="136" height="44" rx="22" fill="#c4124a" />
+              <text
+                x="138"
+                y="316"
+                text-anchor="middle"
+                font-family="Onest,sans-serif"
+                font-weight="700"
+                font-size="16"
+                fill="#fff"
+              >
+                Ver menú
+              </text>
+              <rect x="330" y="90" width="330" height="340" fill="#ffb52e" />
+              <circle cx="480" cy="235" r="112" fill="#ffd98a" />
+              <ellipse cx="475" cy="350" rx="125" ry="20" fill="#d9731f" />
+              <path d="M550 232c62-8 62 74-14 66" fill="none" stroke="#a30d3b" stroke-width="17" />
+              <path d="M388 205H558C558 300 530 344 473 344S388 300 388 205Z" fill="#c4124a" />
+              <path d="M515 205H558C558 300 530 344 473 344 508 320 517 270 515 205Z" fill="#960a37" />
+              <ellipse cx="473" cy="205" rx="85" ry="19" fill="#ff8f6b" />
+              <ellipse cx="473" cy="207" rx="72" ry="13" fill="#4a1520" />
+              <path
+                class="steam"
+                d="M448 175c-15-20 15-28 0-50M490 175c-15-20 15-28 0-50"
+                fill="none"
+                stroke="#fff6ea"
+                stroke-width="7"
+                stroke-linecap="round"
+              />
+            </svg>
+          </article>
+          <div class="two">
+            <article class="job sys anim">
+              <div class="txt">
+                <h3>Sistemas web</h3>
+                <p>
+                  Una herramienta a la medida para llevar clientes, pedidos, citas o inventario desde el
+                  navegador, sin hojas sueltas.
+                </p>
+              </div>
+              <svg
+                viewBox="0 0 640 290"
+                preserveAspectRatio="xMinYMin slice"
+                role="img"
+                aria-label="Ejemplo de sistema para organizar pedidos"
+              >
+                <rect x="60" y="16" width="620" height="420" rx="18" fill="#d9811a" />
+                <rect x="44" y="4" width="620" height="420" rx="18" fill="#fff" />
+                <path d="M44 324V22A18 18 0 0 1 62 4H176V324Z" fill="#3b0820" />
+                <g font-family="Onest,sans-serif" font-size="17" fill="#ffe9cf">
+                  <rect x="56" y="28" width="108" height="40" rx="10" fill="#c4124a" />
+                  <text x="70" y="54" fill="#fff">Pedidos</text>
+                  <text x="70" y="102">Clientes</text>
+                  <text x="70" y="146">Inventario</text>
+                  <text x="70" y="190">Reportes</text>
+                </g>
+                <g font-family="Onest,sans-serif" font-size="17" fill="#3b0820">
+                  <g font-weight="700">
+                    <text x="200" y="46">Nuevos</text>
+                    <text x="352" y="46">En proceso</text>
+                    <text x="504" y="46">Listos</text>
+                  </g>
+                  <g fill="#ffe9cf">
+                    <rect x="200" y="62" width="136" height="72" rx="12" />
+                    <rect x="352" y="62" width="136" height="72" rx="12" fill="#ffcf73" />
+                    <rect x="504" y="62" width="136" height="72" rx="12" />
+                    <rect x="504" y="146" width="136" height="72" rx="12" />
+                  </g>
+                  <text x="214" y="92">Pastel</text>
+                  <text x="366" y="92">Pan de yema</text>
+                  <text x="518" y="92">Conchas</text>
+                  <text x="518" y="176">Roscas</text>
+                  <g fill="#c4124a">
+                    <rect x="214" y="108" width="50" height="8" rx="4" />
+                    <rect x="366" y="108" width="84" height="8" rx="4" />
+                    <rect x="518" y="108" width="100" height="8" rx="4" />
+                    <rect x="518" y="192" width="100" height="8" rx="4" />
+                  </g>
+                  <g class="mv">
+                    <rect x="200" y="146" width="136" height="72" rx="12" fill="#ffcf73" />
+                    <text x="214" y="176">Galletas</text>
+                    <rect x="214" y="192" width="70" height="8" rx="4" fill="#c4124a" />
+                  </g>
+                </g>
+              </svg>
+            </article>
+            <article class="job bot anim">
+              <div class="txt">
+                <h3>Bots con inteligencia artificial</h3>
+                <p>
+                  Para WhatsApp y Telegram. Entienden lo que tu cliente escribe con sus propias palabras,
+                  responden dudas y registran pedidos o citas.
+                </p>
+              </div>
+              <svg
+                viewBox="0 0 440 290"
+                preserveAspectRatio="xMidYMin meet"
+                role="img"
+                aria-label="Ejemplo de bot que agenda una cita"
+              >
+                <g font-family="Onest,sans-serif" font-size="18">
+                  <g class="say2" style="animation-delay: 0.2s">
+                    <path
+                      d="M190 14H392a20 20 0 0 1 20 20V62H190a20 20 0 0 1-20-20V34a20 20 0 0 1 20-20Z"
+                      fill="#ffb52e"
+                    />
+                    <text x="190" y="44" fill="#3b0820">¿Tienen cita mañana?</text>
+                  </g>
+                  <g class="say2" style="animation-delay: 0.9s">
+                    <path
+                      d="M48 80H282a20 20 0 0 1 20 20v36a20 20 0 0 1-20 20H28V100a20 20 0 0 1 20-20Z"
+                      fill="#c4124a"
+                    />
+                    <g fill="#fff">
+                      <text x="48" y="112">Sí. Elige un horario:</text>
+                      <text x="48" y="138" font-weight="700">10:00, 12:30 o 17:00</text>
+                    </g>
+                  </g>
+                  <g class="say2" style="animation-delay: 1.7s">
+                    <path
+                      d="M312 174H392a20 20 0 0 1 20 20v28H312a20 20 0 0 1-20-20v-8a20 20 0 0 1 20-20Z"
+                      fill="#ffb52e"
+                    />
+                    <text x="326" y="204" fill="#3b0820">12:30</text>
+                  </g>
+                  <g class="say2" style="animation-delay: 2.4s">
+                    <path d="M48 230H250a20 20 0 0 1 20 20v28H28V250a20 20 0 0 1 20-20Z" fill="#c4124a" />
+                    <text x="48" y="260" fill="#fff">Listo, cita registrada.</text>
+                  </g>
+                </g>
+              </svg>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="done" id="proyectos">
+        <div class="wrap">
+          <div class="head">
+            <h2>Sistemas que ya realicé</h2>
+            <p>
+              He desarrollado sistemas para estos cuatro giros. Si el tuyo es otro, platicamos cómo adaptarlo.
+            </p>
+          </div>
+        </div>
+        <ul class="tiles anim">
+          <li style="--c: #3b0820">
+            <svg viewBox="0 0 300 300" aria-hidden="true">
+              <circle cx="150" cy="150" r="108" fill="#5c1030" />
+              <path d="M150 56 226 84V148C226 200 192 232 150 250 108 232 74 200 74 148V84Z" fill="#ffb52e" />
+              <path d="M150 56 226 84V148C226 200 192 232 150 250Z" fill="#ee8a1f" />
+              <path d="M150 78 206 98V148C206 188 182 212 150 227 118 212 94 188 94 148V98Z" fill="#c4124a" />
+              <path
+                class="star"
+                d="M150 106 162 135 193 137 169 157 177 187 150 170 123 187 131 157 107 137 138 135Z"
+                fill="#fff6ea"
+              />
+            </svg>
+            <h3>Seguridad pública</h3>
+          </li>
+          <li style="--c: #ff9440; --t: #3b0820">
+            <svg viewBox="0 0 300 300" aria-hidden="true">
+              <circle cx="150" cy="150" r="108" fill="#ffb52e" />
+              <path d="M60 236H252L228 252H84Z" fill="#c95a1c" />
+              <g class="box">
+                <path d="M150 74 238 112V202L150 244 62 202V112Z" fill="#e08a3c" />
+                <path d="M150 74 238 112 150 152 62 112Z" fill="#ffd98a" />
+                <path d="M238 112V202L150 244V152Z" fill="#b8581f" />
+                <path d="M106 93 194 132V166L174 175V141L86 101Z" fill="#c4124a" />
+                <path d="M78 164 118 183V211L78 192Z" fill="#fff6ea" />
+                <path d="M85 175 111 187M85 184 103 192" stroke="#3b0820" stroke-width="4" />
+              </g>
+            </svg>
+            <h3>Gestión de paquetería</h3>
+          </li>
+          <li style="--c: #c4124a">
+            <svg viewBox="0 0 300 300" aria-hidden="true">
+              <circle cx="150" cy="150" r="108" fill="#960a37" />
+              <path class="road" d="M28 245H272" stroke="#ffb52e" stroke-width="7" />
+              <g fill="#ffd98a" stroke="#2a0617" stroke-width="13">
+                <circle cx="82" cy="202" r="36" />
+                <circle cx="222" cy="202" r="36" />
+              </g>
+              <g fill="none" stroke="#c98f3a" stroke-width="4">
+                <path
+                  class="w"
+                  d="M82 173V231M53 202H111M61.500 181.500 102.500 222.500M61.500 222.500 102.500 181.500"
+                />
+                <path
+                  class="w"
+                  d="M222 173V231M193 202H251M201.500 181.500 242.500 222.500M201.500 222.500 242.500 181.500"
+                />
+              </g>
+              <g fill="#2a0617">
+                <circle cx="82" cy="202" r="8" />
+                <circle cx="222" cy="202" r="8" />
+              </g>
+              <g class="ride">
+                <path
+                  d="M222 202 190 112M82 202 126 156"
+                  fill="none"
+                  stroke="#fff6ea"
+                  stroke-width="9"
+                  stroke-linecap="round"
+                />
+                <path d="M120 160H182L172 212H122Z" fill="#fff6ea" />
+                <path d="M128 174H172M126 186H170M125 198H168" stroke="#c98f76" stroke-width="5" />
+                <path d="M150 214H56" stroke="#ffcf73" stroke-width="10" stroke-linecap="round" />
+                <path d="M128 156C124 128 150 116 194 126L200 148 178 162Z" fill="#ffb52e" />
+                <path d="M129 148C150 156 180 154 199 145L200 148 178 162 128 156Z" fill="#ee8a1f" />
+                <path d="M58 134C80 128 108 132 134 142L128 160C104 160 84 156 58 134Z" fill="#2a0617" />
+                <path d="M190 114 166 102" stroke="#2a0617" stroke-width="9" stroke-linecap="round" />
+                <circle cx="206" cy="124" r="14" fill="#fff6ea" />
+                <path
+                  d="M188 176C204 154 240 152 256 172"
+                  fill="none"
+                  stroke="#ffb52e"
+                  stroke-width="8"
+                  stroke-linecap="round"
+                />
+              </g>
+            </svg>
+            <h3>Taller de motocicletas</h3>
+          </li>
+          <li style="--c: #ffd98a; --t: #3b0820">
+            <svg viewBox="0 0 300 300" aria-hidden="true">
+              <defs>
+                <clipPath id="po"><rect x="76" y="92" width="58" height="126" /></clipPath>
+              </defs>
+              <circle cx="150" cy="150" r="108" fill="#ff9440" />
+              <rect x="76" y="92" width="58" height="126" fill="#fff6ea" />
+              <g clip-path="url(#po)" stroke="#c4124a" stroke-width="17">
+                <path
+                  class="pole"
+                  d="M60 130 150 76M60 178 150 124M60 226 150 172M60 274 150 220M60 322 150 268"
+                />
+              </g>
+              <path d="M116 92H134V218H116Z" fill="#3b0820" opacity=".18" />
+              <path d="M66 78H144V96H66ZM66 214H144V232H66Z" fill="#3b0820" />
+              <circle cx="105" cy="64" r="17" fill="#3b0820" />
+              <path d="M88 232H122V250H88Z" fill="#3b0820" />
+              <g class="cutl">
+                <path d="M176 74 220 188 206 194Z" fill="#fff6ea" />
+                <circle cx="226" cy="210" r="19" fill="none" stroke="#c4124a" stroke-width="10" />
+              </g>
+              <g class="cutr">
+                <path d="M234 74 190 188 204 194Z" fill="#ffe0c0" />
+                <circle cx="184" cy="210" r="19" fill="none" stroke="#c4124a" stroke-width="10" />
+              </g>
+              <circle cx="205" cy="152" r="6" fill="#3b0820" />
+            </svg>
+            <h3>Barberías</h3>
+          </li>
+        </ul>
+      </section>
+
+      <section class="sec how anim" id="proceso">
+        <div class="wrap">
+          <h2>Cómo avanzamos, paso a paso</h2>
+          <ol>
+            <li style="--c: #ffd98a; --h: 230px; --x: 0">
+              <h3>Platicamos</h3>
+              <p>Me cuentas qué necesitas y qué problema quieres resolver.</p>
+            </li>
+            <li style="--c: #ff9440; --h: 280px; --x: 5%">
+              <h3>Definimos</h3>
+              <p>Acordamos por escrito el alcance, el costo y las fechas.</p>
+            </li>
+            <li style="--c: #c4124a; --t: #fff; --h: 330px; --x: 10%">
+              <h3>Construyo</h3>
+              <p>Ves avances y me dices qué ajustar antes de terminar.</p>
+            </li>
+            <li style="--c: #3b0820; --t: #fff; --h: 380px; --x: 15%">
+              <h3>Publicamos</h3>
+              <p>Dejo tu proyecto en línea y te explico cómo usarlo.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="sec me2" id="sobre-mi">
+        <div class="wrap">
+          <div class="t">
+            <h2>Hablas directo con quien programa</h2>
+            <p>Trabajo por mi cuenta, así que la persona que escucha tu idea es la misma que la construye.</p>
+          </div>
+          <dl>
+            <div>
+              <dt>Experiencia</dt>
+              <dd>3 años en desarrollo web</dd>
+            </div>
+            <div>
+              <dt>Formación</dt>
+              <dd>Ingeniería en Sistemas Computacionales</dd>
+            </div>
+            <div>
+              <dt>Ubicación</dt>
+              <dd>Oaxaca de Juárez, Oaxaca</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacto" class="anim" style="overflow: hidden">
+      <svg class="greca" aria-hidden="true">
+        <defs>
+          <pattern id="gr" width="72" height="52" patternUnits="userSpaceOnUse">
+            <path d="M0 52V44H8V36H16V28H24V20H32V4H64V36H44V20H52V28H56V12H40V44H72V52Z" fill="#c4124a" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="52" fill="url(#gr)" />
+      </svg>
+      <div class="end">
+        <div class="wrap sec">
+          <h2>Cuéntame qué quieres construir</h2>
+          <div class="g">
+            <p class="num">220 643 1086</p>
+            <div class="act">
+              <a
+                class="btn"
+                target="_blank"
+                rel="noopener"
+                href="https://wa.me/522206431086?text=Hola%20Guillermo%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20de%20un%20proyecto."
+                >Abrir WhatsApp</a
+              ><button class="btn b" id="copy" type="button">Copiar número</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="foot"><div class="wrap">Guillermo Aguilar Santiago, desarrollador web fullstack</div></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
