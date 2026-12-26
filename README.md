@@ -19,11 +19,12 @@ Abre `index.html` con doble clic. También funciona con la extensión Live Serve
 - `404.html`: página para enlaces que no existen
 - `fonts/`: letras Onest y Unbounded, con su licencia libre (OFL)
 - `img/`: ícono de la pestaña y del celular, e imagen que sale al compartir el enlace
+- `js/tema.js`: modo claro y oscuro
 - `js/main.js`: bot, menú flotante, botón de copiar y activación de animaciones
 
 ## Cambios comunes
 
-- **Colores:** variables al inicio de `css/styles.css`. El primer bloque es el modo claro y el que sigue, el oscuro.
+- **Colores:** variables al inicio de `css/styles.css`. El primer bloque es el modo claro y el de `data-theme="dark"`, el oscuro.
 - **Número de WhatsApp:** busca `2206431086` y `220 643 1086` en `index.html` y `js/main.js`. En los enlaces lleva el 52 al inicio.
 - **Preguntas del bot:** arreglo `steps` en `js/main.js`.
 - **Agregar algo de otro sitio** (mapa, video, analítica): hay que permitirlo en `Content-Security-Policy`, al inicio de `index.html`.
