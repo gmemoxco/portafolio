@@ -5,7 +5,7 @@
     <!-- Seguridad: solo corre el código de este sitio. Nada de scripts, marcos, envíos ni conexiones de otros. -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'"
     />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Guillermo Aguilar Santiago</title>
@@ -13,16 +13,27 @@
       name="description"
       content="Desarrollador web fullstack en Oaxaca. Páginas web, sistemas web y bots con inteligencia artificial para WhatsApp y Telegram."
     />
+    <link rel="canonical" href="https://gmemoxco.github.io/portafolio/" />
+    <!-- Tarjeta que sale al compartir el enlace. Las direcciones deben ir completas. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:url" content="https://gmemoxco.github.io/portafolio/" />
+    <meta property="og:title" content="Guillermo Aguilar, desarrollador web" />
+    <meta property="og:description" content="Páginas, sistemas y bots con inteligencia artificial, a tu presupuesto. Oaxaca de Juárez." />
+    <meta property="og:image" content="https://gmemoxco.github.io/portafolio/img/compartir.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Emblema GA de Guillermo Aguilar: páginas, sistemas y bots" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#ffb52e" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#4a0b2a" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="img/icono-32.png" sizes="32x32" type="image/png" />
     <link rel="icon" href="img/icono.svg" sizes="any" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="img/icono-180.png" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@500;700&display=swap"
-    />
+    <link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
@@ -553,7 +564,12 @@
           </div>
         </div>
       </div>
-      <div class="foot"><div class="wrap">Guillermo Aguilar Santiago, desarrollador web fullstack</div></div>
+      <div class="foot">
+        <div class="wrap">
+          <p>© <span id="year">2026</span> Guillermo Aguilar Santiago, desarrollador web fullstack</p>
+          <a href="https://github.com/gmemoxco" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
     </footer>
 
     <script src="js/main.js"></script>

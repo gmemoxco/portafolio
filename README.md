@@ -16,7 +16,9 @@ Abre `index.html` con doble clic. También funciona con la extensión Live Serve
 
 - `index.html`: textos, secciones e ilustraciones SVG
 - `css/styles.css`: colores, diseño y animaciones
-- `img/`: ícono de la pestaña y del celular
+- `404.html`: página para enlaces que no existen
+- `fonts/`: letras Onest y Unbounded, con su licencia libre (OFL)
+- `img/`: ícono de la pestaña y del celular, e imagen que sale al compartir el enlace
 - `js/main.js`: bot, menú flotante, botón de copiar y activación de animaciones
 
 ## Cambios comunes
@@ -25,5 +27,5 @@ Abre `index.html` con doble clic. También funciona con la extensión Live Serve
 - **Número de WhatsApp:** busca `2206431086` y `220 643 1086` en `index.html` y `js/main.js`. En los enlaces lleva el 52 al inicio.
 - **Preguntas del bot:** arreglo `steps` en `js/main.js`.
 - **Agregar algo de otro sitio** (mapa, video, analítica): hay que permitirlo en `Content-Security-Policy`, al inicio de `index.html`.
+- **Dominio o nombre del repositorio:** si cambian, actualiza `gmemoxco.github.io/portafolio` en `index.html` y las rutas `/portafolio/` en `404.html`.
 
-Las letras (Unbounded y Onest) se cargan de Google Fonts, así que necesitan internet.

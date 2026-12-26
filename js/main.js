@@ -388,6 +388,7 @@
     late = new IntersectionObserver(turn, { rootMargin: "0px 0px -30% 0px" });
   for (const e of document.querySelectorAll(".anim")) (e.matches(".how,.bot") ? late : seen).observe(e);
   show();
+  document.getElementById("year").textContent = new Date().getFullYear();
   const c = document.getElementById("copy");
   c.onclick = async () => {
     try {
