@@ -14,7 +14,11 @@
   const paint = (theme) => {
     const dark = theme === "dark";
     root.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]').content = dark ? "#2e0719" : "#ffb52e";
+    // Se cambia la etiqueta completa: hay versiones de Safari que no notan si solo cambia su valor
+    const meta = document.createElement("meta");
+    meta.name = "theme-color";
+    meta.content = dark ? "#2e0719" : "#ffb52e";
+    document.querySelector('meta[name="theme-color"]').replaceWith(meta);
     document.getElementById("tema")?.setAttribute("aria-pressed", dark);
   };
   const auto = () => paint(read() || (system.matches ? "dark" : "light"));

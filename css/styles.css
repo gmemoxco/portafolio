@@ -49,12 +49,15 @@
   --opth: #ffe3d6;
   --ph: #7a5564;
   --dot: #c4124a;
+  /* Color de la barra del navegador. Sin animación: Safari en iPhone solo lo lee al momento del cambio */
+  --bar: #ffb52e;
   /* Al cambiar de modo, los colores pasan de día a noche poco a poco */
   transition-property: --bg, --ink, --soft, --sky, --sky2, --sun, --cta, --ctat, --m1, --m2, --m3, --field, --line, --how, --howt, --chat, --chatt, --bub, --opt, --optb, --optt, --opth, --ph, --dot;
   transition-duration: 0.7s;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --bar: #2e0719;
   --bg: #1f0711;
   --ink: #ffeede;
   --soft: #dcb3b4;
@@ -206,17 +209,18 @@
   min-width: 0;
 }
 html {
+  background-color: var(--bar);
   scroll-behavior: smooth;
   scroll-padding-top: 0;
 }
-/* Safari pinta su barra con el color del body: va amarillo y el fondo normal lo pone el contenido */
+/* Safari pinta su barra con el color del body: va amarillo de día y vino de noche. El fondo normal lo pone el contenido */
 main,
 footer {
   background: var(--bg);
 }
 body {
   margin: 0;
-  background-color: var(--sky);
+  background-color: var(--bar);
   color: var(--ink);
   font:
     17px/1.55 Onest,
@@ -409,8 +413,11 @@ nav a {
 .menu.on .tema {
   color: #fff6ea;
 }
-.tema:hover {
-  background: #ffffff2e;
+/* Solo con ratón: en celular el círculo se quedaba marcado después de tocar */
+@media (hover: hover) {
+  .tema:hover {
+    background: #ffffff2e;
+  }
 }
 .tema:active {
   transform: scale(0.9);
