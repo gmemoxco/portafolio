@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://gmemoxco.github.io/portafolio/" />
     <meta property="og:title" content="Guillermo Aguilar, desarrollador web" />
     <meta property="og:description" content="Páginas web, sistemas a tu medida y bots integrados con IA. Oaxaca de Juárez." />
-    <meta property="og:image" content="https://gmemoxco.github.io/portafolio/img/compartir.png?v=2" />
+    <meta property="og:image" content="https://gmemoxco.github.io/portafolio/img/compartir.png?v=3" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -28,14 +28,14 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#86ccff" />
-    <link rel="icon" href="img/icono-32.png?v=2" sizes="32x32" type="image/png" />
-    <link rel="icon" href="img/icono.svg?v=2" sizes="any" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="img/icono-180.png?v=2" />
+    <link rel="icon" href="img/icono-32.png?v=3" sizes="32x32" type="image/png" />
+    <link rel="icon" href="img/icono.svg?v=3" sizes="any" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/icono-180.png?v=3" />
     <link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Va antes de los estilos para que la página no parpadee al abrir en modo oscuro -->
-    <script src="js/tema.js?v=2"></script>
-    <link rel="stylesheet" href="css/styles.css?v=2" />
+    <script src="js/tema.js?v=3"></script>
+    <link rel="stylesheet" href="css/styles.css?v=3" />
   </head>
   <body>
     <div class="menu" id="menu">
@@ -272,166 +272,112 @@
         <div class="wrap">
           <div class="head">
             <h2>Lo que puedo construir para ti</h2>
-            <p>Las pantallas son ejemplos ilustrativos. La tuya se diseña con tu marca y tu contenido.</p>
+            <p>
+              Prueba los tres aquí mismo, con una veterinaria inventada. Lo que agendes en la página o con el bot
+              aparece en el sistema.
+            </p>
           </div>
-          <article class="job anim">
+          <article class="job pag anim">
             <div class="txt">
+              <p class="tag">Lo que ve tu cliente</p>
               <h3>Páginas web</h3>
               <p>
                 Un sitio claro para presentar tu negocio, mostrar lo que vendes y recibir mensajes. Se adapta
                 a celular, tableta y computadora.
               </p>
+              <p class="try">Pruébala: agenda una cita.</p>
             </div>
-            <svg
-              viewBox="0 0 640 400"
-              preserveAspectRatio="xMinYMin slice"
-              role="img"
-              aria-label="Ejemplo de página web de una cafetería"
-            >
-              <rect x="58" y="62" width="620" height="380" rx="20" fill="#142a85" />
-              <rect x="40" y="46" width="620" height="380" rx="20" fill="#f2f7ff" />
-              <path d="M40 90V66a20 20 0 0 1 20-20H660V90Z" fill="#c3dcff" />
-              <g fill="#2348e0">
-                <circle cx="66" cy="68" r="6" />
-                <circle cx="86" cy="68" r="6" />
-                <circle cx="106" cy="68" r="6" />
-              </g>
-              <g font-family="Unbounded,sans-serif" fill="#0a1640">
-                <text x="70" y="172" font-size="28">Café recién</text>
-                <text x="70" y="208" font-size="28">tostado</text>
-              </g>
-              <rect x="70" y="236" width="190" height="9" rx="4" fill="#b4c4e4" />
-              <rect x="70" y="256" width="150" height="9" rx="4" fill="#b4c4e4" />
-              <rect x="70" y="288" width="136" height="44" rx="22" fill="#2348e0" />
-              <text
-                x="138"
-                y="316"
-                text-anchor="middle"
-                font-family="Onest,sans-serif"
-                font-weight="700"
-                font-size="16"
-                fill="#fff"
-              >
-                Ver menú
-              </text>
-              <rect x="330" y="90" width="330" height="340" fill="#5ad4f0" />
-              <circle cx="480" cy="235" r="112" fill="#c3e6ff" />
-              <ellipse cx="475" cy="350" rx="125" ry="20" fill="#35aed0" />
-              <path d="M550 232c62-8 62 74-14 66" fill="none" stroke="#1a37b5" stroke-width="17" />
-              <path d="M388 205H558C558 300 530 344 473 344S388 300 388 205Z" fill="#2348e0" />
-              <path d="M515 205H558C558 300 530 344 473 344 508 320 517 270 515 205Z" fill="#1a35ad" />
-              <ellipse cx="473" cy="205" rx="85" ry="19" fill="#7d95ff" />
-              <ellipse cx="473" cy="207" rx="72" ry="13" fill="#3a2418" />
-              <path
-                class="steam"
-                d="M448 175c-15-20 15-28 0-50M490 175c-15-20 15-28 0-50"
-                fill="none"
-                stroke="#f2f7ff"
-                stroke-width="7"
-                stroke-linecap="round"
-              />
-            </svg>
+            <div class="demo web" id="demo-pagina" role="group" aria-label="Demo de página web">
+              <div class="chrome"><i></i><i></i><i></i><span>Veterinaria Luna</span></div>
+              <div class="tabs">
+                <button type="button" data-go="inicio" aria-pressed="true">Inicio</button>
+                <button type="button" data-go="servicios" aria-pressed="false">Servicios</button>
+                <button type="button" data-go="agendar" aria-pressed="false">Agendar</button>
+              </div>
+              <div class="view hi" data-view="inicio">
+                <div>
+                  <h4 tabindex="-1">Cuidamos a quien más quieres</h4>
+                  <p>Consultas, vacunas y estética para perros y gatos.</p>
+                  <button type="button" class="go" data-go="agendar">Agendar cita</button>
+                </div>
+                <svg viewBox="0 0 240 260" aria-hidden="true">
+                  <clipPath id="gato"><circle cx="120" cy="136" r="104" /></clipPath>
+                  <circle cx="120" cy="136" r="104" fill="#c3e6ff" />
+                  <path clip-path="url(#gato)" d="M52 260C52 196 82 172 120 172S188 196 188 260Z" fill="#0a1640" />
+                  <path d="M62 50 104 78H136L178 50V126C178 160 152 184 120 184S62 160 62 126Z" fill="#0a1640" />
+                  <path d="M74 72 94 86 74 100ZM166 72 146 86 166 100Z" fill="#b9a2ff" />
+                  <g class="blink" fill="#4be0ae">
+                    <circle cx="96" cy="122" r="12" />
+                    <circle cx="144" cy="122" r="12" />
+                  </g>
+                  <path d="M94 112h5v20h-5zM142 112h5v20h-5z" fill="#0a1640" />
+                  <path d="M112 142H128L120 151Z" fill="#ff8fdc" />
+                  <path
+                    d="M120 151v7M108 162q12 6 24 0M78 146 44 140M78 154 46 160M162 146 196 140M162 154 194 160"
+                    fill="none"
+                    stroke="#f2f7ff"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <path d="M88 184q32 16 64 0v12q-32 16-64 0Z" fill="#7c4dff" />
+                  <circle cx="120" cy="206" r="10" fill="#5ad4f0" />
+                </svg>
+              </div>
+              <div class="view" data-view="servicios" hidden>
+                <h4 tabindex="-1">¿Qué necesita tu mascota?</h4>
+                <div class="list" id="d-servicios"></div>
+              </div>
+              <div class="view" data-view="agendar" hidden>
+                <h4 tabindex="-1">Agenda tu cita</h4>
+                <p id="d-ps">Servicio</p>
+                <div class="chips" id="d-serv" role="group" aria-labelledby="d-ps"></div>
+                <p id="d-ph">Horario de mañana</p>
+                <div class="chips" id="d-hora" role="group" aria-labelledby="d-ph"></div>
+                <button type="button" class="go" id="d-ok">Confirmar cita</button>
+              </div>
+              <div class="view" data-view="listo" hidden>
+                <h4 tabindex="-1">¡Cita confirmada!</h4>
+                <p id="d-res"></p>
+                <p>El negocio ya la tiene en su sistema.</p>
+                <button type="button" class="go" data-sys>Verla en el sistema</button>
+              </div>
+            </div>
           </article>
           <div class="two">
             <article class="job sys anim">
               <div class="txt">
+                <p class="tag">Donde trabajas tú</p>
                 <h3>Sistemas web</h3>
                 <p>
                   Una herramienta a la medida para llevar clientes, pedidos, citas o inventario desde el
                   navegador, sin hojas sueltas.
                 </p>
+                <p class="try">Pruébalo: atiende una cita y revisa el reporte.</p>
               </div>
-              <svg
-                viewBox="0 0 640 290"
-                preserveAspectRatio="xMinYMin slice"
-                role="img"
-                aria-label="Ejemplo de sistema para organizar pedidos"
-              >
-                <rect x="60" y="16" width="620" height="420" rx="18" fill="#35aed0" />
-                <rect x="44" y="4" width="620" height="420" rx="18" fill="#fff" />
-                <path d="M44 324V22A18 18 0 0 1 62 4H176V324Z" fill="#0a1640" />
-                <g font-family="Onest,sans-serif" font-size="17" fill="#dfeaff">
-                  <rect x="56" y="28" width="108" height="40" rx="10" fill="#2348e0" />
-                  <text x="70" y="54" fill="#fff">Pedidos</text>
-                  <text x="70" y="102">Clientes</text>
-                  <text x="70" y="146">Inventario</text>
-                  <text x="70" y="190">Reportes</text>
-                </g>
-                <g font-family="Onest,sans-serif" font-size="17" fill="#0a1640">
-                  <g font-weight="700">
-                    <text x="200" y="46">Nuevos</text>
-                    <text x="352" y="46">En proceso</text>
-                    <text x="504" y="46">Listos</text>
-                  </g>
-                  <g fill="#dfeaff">
-                    <rect x="200" y="62" width="136" height="72" rx="12" />
-                    <rect x="352" y="62" width="136" height="72" rx="12" fill="#a5e4f5" />
-                    <rect x="504" y="62" width="136" height="72" rx="12" />
-                    <rect x="504" y="146" width="136" height="72" rx="12" />
-                  </g>
-                  <text x="214" y="92">Pastel</text>
-                  <text x="366" y="92">Pan de yema</text>
-                  <text x="518" y="92">Conchas</text>
-                  <text x="518" y="176">Roscas</text>
-                  <g fill="#2348e0">
-                    <rect x="214" y="108" width="50" height="8" rx="4" />
-                    <rect x="366" y="108" width="84" height="8" rx="4" />
-                    <rect x="518" y="108" width="100" height="8" rx="4" />
-                    <rect x="518" y="192" width="100" height="8" rx="4" />
-                  </g>
-                  <g class="mv">
-                    <rect x="200" y="146" width="136" height="72" rx="12" fill="#a5e4f5" />
-                    <text x="214" y="176">Galletas</text>
-                    <rect x="214" y="192" width="70" height="8" rx="4" fill="#2348e0" />
-                  </g>
-                </g>
-              </svg>
+              <div class="demo app" id="demo-sistema" role="group" aria-label="Demo de sistema web" tabindex="-1">
+                <div class="side">
+                  <button type="button" data-tab="citas" aria-pressed="true">Citas</button>
+                  <button type="button" data-tab="clientes" aria-pressed="false">Clientes</button>
+                  <button type="button" data-tab="reportes" aria-pressed="false">Reportes</button>
+                </div>
+                <div class="work" id="d-work"></div>
+                <p class="sr" id="d-aviso" role="status"></p>
+              </div>
             </article>
             <article class="job bot anim">
               <div class="txt">
+                <p class="tag">El que contesta por ti</p>
                 <h3>Bots con inteligencia artificial</h3>
                 <p>
                   Para WhatsApp y Telegram. Entienden lo que tu cliente escribe con sus propias palabras,
                   responden dudas y registran pedidos o citas.
                 </p>
+                <p class="try">Pruébalo: elige un mensaje.</p>
               </div>
-              <svg
-                viewBox="0 0 440 290"
-                preserveAspectRatio="xMidYMin meet"
-                role="img"
-                aria-label="Ejemplo de bot que agenda una cita"
-              >
-                <g font-family="Onest,sans-serif" font-size="18">
-                  <g class="say2" style="animation-delay: 0.2s">
-                    <path
-                      d="M190 14H392a20 20 0 0 1 20 20V62H190a20 20 0 0 1-20-20V34a20 20 0 0 1 20-20Z"
-                      fill="#5ad4f0"
-                    />
-                    <text x="190" y="44" fill="#0a1640">¿Tienen cita mañana?</text>
-                  </g>
-                  <g class="say2" style="animation-delay: 0.9s">
-                    <path
-                      d="M48 80H282a20 20 0 0 1 20 20v36a20 20 0 0 1-20 20H28V100a20 20 0 0 1 20-20Z"
-                      fill="#2348e0"
-                    />
-                    <g fill="#fff">
-                      <text x="48" y="112">Sí. Elige un horario:</text>
-                      <text x="48" y="138" font-weight="700">10:00, 12:30 o 17:00</text>
-                    </g>
-                  </g>
-                  <g class="say2" style="animation-delay: 1.7s">
-                    <path
-                      d="M312 174H392a20 20 0 0 1 20 20v28H312a20 20 0 0 1-20-20v-8a20 20 0 0 1 20-20Z"
-                      fill="#5ad4f0"
-                    />
-                    <text x="326" y="204" fill="#0a1640">12:30</text>
-                  </g>
-                  <g class="say2" style="animation-delay: 2.4s">
-                    <path d="M48 230H250a20 20 0 0 1 20 20v28H28V250a20 20 0 0 1 20-20Z" fill="#2348e0" />
-                    <text x="48" y="260" fill="#fff">Listo, cita registrada.</text>
-                  </g>
-                </g>
-              </svg>
+              <div class="demo chat" role="group" aria-label="Demo de bot">
+                <div class="log" id="d-log" aria-live="polite" tabindex="0" aria-label="Conversación de ejemplo"></div>
+                <div class="ops" id="d-ops"></div>
+              </div>
             </article>
           </div>
         </div>
@@ -639,6 +585,7 @@
       </div>
     </footer>
 
-    <script src="js/main.js?v=2"></script>
+    <script src="js/main.js?v=3"></script>
+    <script src="js/demos.js?v=3"></script>
   </body>
 </html>

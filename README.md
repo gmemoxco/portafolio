@@ -21,11 +21,13 @@ Abre `index.html` con doble clic. También funciona con la extensión Live Serve
 - `img/`: ícono de la pestaña y del celular, e imagen que sale al compartir el enlace
 - `js/tema.js`: modo claro y oscuro
 - `js/main.js`: bot, menú flotante, botón de copiar y activación de animaciones
+- `js/demos.js`: demos de Servicios (página, sistema y bot), que comparten las mismas citas de ejemplo
 
 ## Cambios comunes
 
 - **Colores:** variables al inicio de `css/styles.css`. El primer bloque es el modo claro y el de `data-theme="dark"`, el oscuro.
 - **Número de WhatsApp:** busca `2206431086` y `220 643 1086` en `index.html` y `js/main.js`. En los enlaces lleva el 52 al inicio.
+- **Después de cambiar estilos o código:** sube el número de `?v=3` en `index.html` y `404.html` para que nadie vea la versión guardada.
 - **Preguntas del bot:** arreglo `steps` en `js/main.js`.
 - **Agregar algo de otro sitio** (mapa, video, analítica): hay que permitirlo en `Content-Security-Policy`, al inicio de `index.html`.
 - **Dominio o nombre del repositorio:** si cambian, actualiza `gmemoxco.github.io/portafolio` en `index.html` y las rutas `/portafolio/` en `404.html`.
