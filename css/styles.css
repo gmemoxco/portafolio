@@ -1107,6 +1107,7 @@ nav a:hover {
 
 /* ===== Demos de servicios ===== */
 .demo {
+  position: relative;
   /* Los botones del chat toman el color de cada servicio */
   --optb: var(--al);
   --optt: var(--al);
@@ -1153,6 +1154,56 @@ nav a:hover {
   overflow: hidden;
   clip-path: inset(50%);
 }
+/* Cursor que presiona los botones cuando las demos avanzan solas */
+.hand {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 28px;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.3s;
+}
+.playing .hand {
+  opacity: 1;
+}
+.hand::before,
+.hand::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(0 0, 0 78%, 24% 62%, 42% 100%, 62% 91%, 45% 56%, 78% 54%);
+  background: #fff;
+  transition: transform 0.15s;
+  transform-origin: 0 0;
+}
+.hand::before {
+  inset: -3px -5px -5px -2px;
+  background: #0a1640;
+}
+.hand.press::before,
+.hand.press::after {
+  transform: scale(0.78);
+}
+.auto {
+  justify-self: start;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1.5px solid currentColor;
+  border-radius: 22px;
+  background: none;
+  color: var(--ink);
+  font:
+    500 16px/1.2 Onest,
+    sans-serif;
+  cursor: pointer;
+}
+.auto:hover {
+  background: var(--field);
+}
 /* Página */
 .web {
   display: flex;
@@ -1198,15 +1249,24 @@ nav a:hover {
   color: var(--al);
   font-weight: 700;
 }
-.view {
+/* Las vistas comparten el mismo espacio: así la página no brinca al cambiar de una a otra */
+.views {
   flex: 1;
+  display: grid;
+}
+.view,
+.view[hidden] {
+  grid-area: 1 / 1;
   display: grid;
   gap: 12px;
   align-content: center;
   justify-items: start;
   padding: 20px 28px 28px;
 }
-.anim.in .view {
+.view[hidden] {
+  visibility: hidden;
+}
+.anim.in .view:not([hidden]) {
   animation: up 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
   --d: 14px;
 }
@@ -1464,6 +1524,9 @@ nav a:hover {
   }
 }
 @media (max-width: 620px) {
+  .views {
+    min-height: 474px;
+  }
   .view {
     padding: 20px;
   }

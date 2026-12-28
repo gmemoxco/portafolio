@@ -22,7 +22,8 @@
     tab = "citas",
     what = 0,
     time = "",
-    chat = 0;
+    chat = 0,
+    playing = false; // true mientras las demos avanzan solas
 
   const el = (tag, cls, ...kids) => {
     const e = document.createElement(tag);
@@ -36,7 +37,9 @@
     b.onclick = f;
     return b;
   };
-  const focus = (e) => e?.focus({ preventScroll: true });
+  // Cuando avanzan solas no se mueve el foco ni se avisa al lector de pantalla: interrumpiría a quien navega
+  const focus = (e) => playing || e?.focus({ preventScroll: true });
+  const notice = (t) => playing || ($("d-aviso").textContent = t);
   const calm = matchMedia("(prefers-reduced-motion:reduce)");
   const wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
@@ -47,7 +50,7 @@
     tab = "citas";
     system();
     form();
-    $("d-aviso").textContent = `Nueva cita en el sistema: ${service}, ${hour}.`;
+    notice(`Nueva cita en el sistema: ${service}, ${hour}.`);
   };
   const toSystem = () => {
     tab = "citas";
@@ -129,7 +132,7 @@
                   d.state++;
                   fresh = d.id;
                   system();
-                  $("d-aviso").textContent = `${d.pet} pasó a ${states[d.state]}.`;
+                  notice(`${d.pet} pasó a ${states[d.state]}.`);
                   focus($("d-work").querySelector(".new button") || $("demo-sistema"));
                 });
                 b.setAttribute("aria-label", `${actions[state]} a ${d.pet}, ${d.time}`);
@@ -243,7 +246,133 @@
     ask();
   };
 
+  /* ===== Demostración automática ===== */
+  const auto = $("d-auto"),
+    rest = 25000, // tiempo sin tocar nada para que vuelvan a avanzar solas
+    seen = new Set();
+  let on = !calm.matches,
+    held = false,
+    timer;
+  const update = () => {
+    playing = on && !held;
+    auto.textContent = on ? "Pausar demostración" : "Ver demostración automática";
+    $("servicios").classList.toggle("playing", playing);
+    log.setAttribute("aria-live", playing ? "off" : "polite");
+  };
+  const release = () => {
+    // Si alguien sigue dentro con el teclado, se espera otro rato
+    if (document.activeElement?.closest(".demo") && document.activeElement.matches(":focus-visible")) return hold();
+    held = false;
+    update();
+  };
+  const hold = () => {
+    held = true;
+    clearTimeout(timer);
+    timer = setTimeout(release, rest);
+    update();
+  };
+  auto.onclick = () => {
+    on = !on;
+    held = false;
+    clearTimeout(timer);
+    update();
+  };
+  const watch = new IntersectionObserver(
+    (es) => {
+      for (const e of es) seen[e.isIntersecting ? "add" : "delete"](e.target);
+    },
+    { threshold: 0.5 },
+  );
+  // Cada demo avanza solo cuando está a la vista. script recibe tap (presionar) y pause (esperar)
+  const play = async (demo, script) => {
+    const hand = el("i", "hand");
+    hand.setAttribute("aria-hidden", "true");
+    demo.append(hand);
+    watch.observe(demo);
+    for (const type of ["pointerdown", "keydown", "click"]) demo.addEventListener(type, (e) => e.isTrusted && hold(), true);
+    const live = () => playing && seen.has(demo) && !document.hidden;
+    const pause = async (ms) => {
+      await wait(ms);
+      while (!live()) await wait(400);
+    };
+    const tap = async (find) => {
+      // El botón puede tardar en salir, por ejemplo mientras el bot escribe
+      let b;
+      for (let n = 0; n < 25 && !(b = find()); n++) await pause(200);
+      if (!b) return;
+      const box = b.closest(".work, .ops");
+      if (box) box.scrollTop += b.getBoundingClientRect().top - box.getBoundingClientRect().top - 60;
+      const to = b.getBoundingClientRect(),
+        from = demo.getBoundingClientRect();
+      hand.style.transform = `translate(${to.left - from.left + to.width * 0.6}px, ${to.top - from.top + to.height * 0.55}px)`;
+      await pause(800);
+      if (find() !== b) return;
+      hand.classList.add("press");
+      await wait(180);
+      hand.classList.remove("press");
+      if (live()) b.click();
+    };
+    for (;;) {
+      await pause(1200);
+      await script(tap, pause);
+    }
+  };
+  const clean = () => {
+    data = start();
+    fresh = 0;
+    system();
+    form();
+  };
+  const named = (box, text) => () => [...box.querySelectorAll("button")].find((b) => b.textContent === text && !b.disabled);
+  const inView = (view, sel) => () => page.querySelector(`[data-view="${view}"]:not([hidden]) ${sel}`);
+  let turn = 0;
+  const demoPage = async (tap, pause) => {
+    if (data.free.length < 2) clean();
+    turn = (turn + 1) % services.length;
+    await tap(() => page.querySelector('.tabs [data-go="servicios"]'));
+    await pause(1200);
+    await tap(inView("servicios", `.list button:nth-child(${turn + 1})`));
+    await pause(900);
+    await tap(inView("agendar", "#d-hora button:nth-child(2)"));
+    await pause(700);
+    await tap(inView("agendar", "#d-ok:enabled"));
+    await pause(3500);
+    await tap(() => page.querySelector('.tabs [data-go="inicio"]'));
+    await pause(2500);
+  };
+  const demoSystem = async (tap, pause) => {
+    const work = $("d-work"),
+      side = (name) => () => tabs.find((b) => b.dataset.tab === name);
+    if (tab !== "citas") await tap(side("citas"));
+    if (data.dates.every((d) => d.state === 2)) clean();
+    await pause(1500);
+    for (const [state, action] of actions.entries()) {
+      if (data.dates.some((d) => d.state === state)) await tap(named(work, action));
+      await pause(1600);
+    }
+    await tap(side("clientes"));
+    await pause(2200);
+    await tap(side("reportes"));
+    await pause(2800);
+    await tap(side("citas"));
+  };
+  const demoBot = async (tap, pause) => {
+    if (data.free.length < 2) clean();
+    if (log.children.length > 1) hello();
+    await pause(1200);
+    await tap(named(ops, "¿Atienden gatos?"));
+    await pause(2400);
+    await tap(named(ops, "¿Tienen cita mañana?"));
+    await pause(2200);
+    await tap(() => [...ops.querySelectorAll("button")].find((b) => /^\d/.test(b.textContent)));
+    await pause(5500);
+  };
+
   system();
   form();
   hello();
+  update();
+  play(page, demoPage);
+  play($("demo-sistema"), demoSystem);
+  play(log.closest(".demo"), demoBot);
 }

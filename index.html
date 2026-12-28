@@ -18,24 +18,24 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_MX" />
     <meta property="og:url" content="https://gmemoxco.github.io/portafolio/" />
-    <meta property="og:title" content="Guillermo Aguilar, desarrollador web" />
-    <meta property="og:description" content="Páginas web, sistemas a tu medida y bots integrados con IA. Oaxaca de Juárez." />
-    <meta property="og:image" content="https://gmemoxco.github.io/portafolio/img/compartir.png?v=4" />
+    <meta property="og:title" content="Portafolio de Guillermo Aguilar, desarrollador web en Oaxaca" />
+    <meta property="og:description" content="Hola, soy Guillermo. Llevo 3 años en desarrollo web y hago páginas, sistemas y bots a tu medida. Conoce mi trabajo y prueba las demos, sin registrarte." />
+    <meta property="og:image" content="https://gmemoxco.github.io/portafolio/img/compartir.png?v=6" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Emblema GA de Guillermo Aguilar: páginas web, sistemas y bots con IA" />
+    <meta property="og:image:alt" content="Guillermo Aguilar Santiago, desarrollador web en Oaxaca de Juárez: páginas web, sistemas y bots con IA" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#86ccff" />
-    <link rel="icon" href="img/icono-32.png?v=4" sizes="32x32" type="image/png" />
-    <link rel="icon" href="img/icono.svg?v=4" sizes="any" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="img/icono-180.png?v=4" />
+    <link rel="icon" href="img/icono-32.png?v=5" sizes="32x32" type="image/png" />
+    <link rel="icon" href="img/icono.svg?v=5" sizes="any" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/icono-180.png?v=5" />
     <link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Va antes de los estilos para que la página no parpadee al abrir en modo oscuro -->
-    <script src="js/tema.js?v=4"></script>
-    <link rel="stylesheet" href="css/styles.css?v=4" />
+    <script src="js/tema.js?v=5"></script>
+    <link rel="stylesheet" href="css/styles.css?v=5" />
   </head>
   <body>
     <div class="menu" id="menu">
@@ -273,9 +273,10 @@
           <div class="head">
             <h2>Lo que puedo construir para ti</h2>
             <p>
-              Prueba los tres aquí mismo, con una veterinaria inventada. Lo que agendes en la página o con el bot
-              aparece en el sistema.
+              Así trabajan juntos en una veterinaria inventada: lo que se agenda en la página o con el bot
+              aparece en el sistema. Avanzan solos; toca cualquiera y sigues tú.
             </p>
+            <button type="button" class="auto" id="d-auto">Pausar demostración</button>
           </div>
           <article class="job pag anim">
             <div class="txt">
@@ -294,52 +295,54 @@
                 <button type="button" data-go="servicios" aria-pressed="false">Servicios</button>
                 <button type="button" data-go="agendar" aria-pressed="false">Agendar</button>
               </div>
-              <div class="view hi" data-view="inicio">
-                <div>
-                  <h4 tabindex="-1">Cuidamos a quien más quieres</h4>
-                  <p>Consultas, vacunas y estética para perros y gatos.</p>
-                  <button type="button" class="go" data-go="agendar">Agendar cita</button>
+              <div class="views">
+                <div class="view hi" data-view="inicio">
+                  <div>
+                    <h4 tabindex="-1">Cuidamos a quien más quieres</h4>
+                    <p>Consultas, vacunas y estética para perros y gatos.</p>
+                    <button type="button" class="go" data-go="agendar">Agendar cita</button>
+                  </div>
+                  <svg viewBox="0 0 240 260" aria-hidden="true">
+                    <clipPath id="gato"><circle cx="120" cy="136" r="104" /></clipPath>
+                    <circle cx="120" cy="136" r="104" fill="#c3e6ff" />
+                    <path clip-path="url(#gato)" d="M52 260C52 196 82 172 120 172S188 196 188 260Z" fill="#0a1640" />
+                    <path d="M62 50 104 78H136L178 50V126C178 160 152 184 120 184S62 160 62 126Z" fill="#0a1640" />
+                    <path d="M74 72 94 86 74 100ZM166 72 146 86 166 100Z" fill="#b9a2ff" />
+                    <g class="blink" fill="#4be0ae">
+                      <circle cx="96" cy="122" r="12" />
+                      <circle cx="144" cy="122" r="12" />
+                    </g>
+                    <path d="M94 112h5v20h-5zM142 112h5v20h-5z" fill="#0a1640" />
+                    <path d="M112 142H128L120 151Z" fill="#ff8fdc" />
+                    <path
+                      d="M120 151v7M108 162q12 6 24 0M78 146 44 140M78 154 46 160M162 146 196 140M162 154 194 160"
+                      fill="none"
+                      stroke="#f2f7ff"
+                      stroke-width="3"
+                      stroke-linecap="round"
+                    />
+                    <path d="M88 184q32 16 64 0v12q-32 16-64 0Z" fill="#7c4dff" />
+                    <circle cx="120" cy="206" r="10" fill="#5ad4f0" />
+                  </svg>
                 </div>
-                <svg viewBox="0 0 240 260" aria-hidden="true">
-                  <clipPath id="gato"><circle cx="120" cy="136" r="104" /></clipPath>
-                  <circle cx="120" cy="136" r="104" fill="#c3e6ff" />
-                  <path clip-path="url(#gato)" d="M52 260C52 196 82 172 120 172S188 196 188 260Z" fill="#0a1640" />
-                  <path d="M62 50 104 78H136L178 50V126C178 160 152 184 120 184S62 160 62 126Z" fill="#0a1640" />
-                  <path d="M74 72 94 86 74 100ZM166 72 146 86 166 100Z" fill="#b9a2ff" />
-                  <g class="blink" fill="#4be0ae">
-                    <circle cx="96" cy="122" r="12" />
-                    <circle cx="144" cy="122" r="12" />
-                  </g>
-                  <path d="M94 112h5v20h-5zM142 112h5v20h-5z" fill="#0a1640" />
-                  <path d="M112 142H128L120 151Z" fill="#ff8fdc" />
-                  <path
-                    d="M120 151v7M108 162q12 6 24 0M78 146 44 140M78 154 46 160M162 146 196 140M162 154 194 160"
-                    fill="none"
-                    stroke="#f2f7ff"
-                    stroke-width="3"
-                    stroke-linecap="round"
-                  />
-                  <path d="M88 184q32 16 64 0v12q-32 16-64 0Z" fill="#7c4dff" />
-                  <circle cx="120" cy="206" r="10" fill="#5ad4f0" />
-                </svg>
-              </div>
-              <div class="view" data-view="servicios" hidden>
-                <h4 tabindex="-1">¿Qué necesita tu mascota?</h4>
-                <div class="list" id="d-servicios"></div>
-              </div>
-              <div class="view" data-view="agendar" hidden>
-                <h4 tabindex="-1">Agenda tu cita</h4>
-                <p id="d-ps">Servicio</p>
-                <div class="chips" id="d-serv" role="group" aria-labelledby="d-ps"></div>
-                <p id="d-ph">Horario de mañana</p>
-                <div class="chips" id="d-hora" role="group" aria-labelledby="d-ph"></div>
-                <button type="button" class="go" id="d-ok">Confirmar cita</button>
-              </div>
-              <div class="view" data-view="listo" hidden>
-                <h4 tabindex="-1">¡Cita confirmada!</h4>
-                <p id="d-res"></p>
-                <p>El negocio ya la tiene en su sistema.</p>
-                <button type="button" class="go" data-sys>Verla en el sistema</button>
+                <div class="view" data-view="servicios" hidden>
+                  <h4 tabindex="-1">¿Qué necesita tu mascota?</h4>
+                  <div class="list" id="d-servicios"></div>
+                </div>
+                <div class="view" data-view="agendar" hidden>
+                  <h4 tabindex="-1">Agenda tu cita</h4>
+                  <p id="d-ps">Servicio</p>
+                  <div class="chips" id="d-serv" role="group" aria-labelledby="d-ps"></div>
+                  <p id="d-ph">Horario de mañana</p>
+                  <div class="chips" id="d-hora" role="group" aria-labelledby="d-ph"></div>
+                  <button type="button" class="go" id="d-ok">Confirmar cita</button>
+                </div>
+                <div class="view" data-view="listo" hidden>
+                  <h4 tabindex="-1">¡Cita confirmada!</h4>
+                  <p id="d-res"></p>
+                  <p>El negocio ya la tiene en su sistema.</p>
+                  <button type="button" class="go" data-sys>Verla en el sistema</button>
+                </div>
               </div>
             </div>
           </article>
@@ -593,7 +596,7 @@
       </div>
     </footer>
 
-    <script src="js/main.js?v=4"></script>
-    <script src="js/demos.js?v=4"></script>
+    <script src="js/main.js?v=5"></script>
+    <script src="js/demos.js?v=5"></script>
   </body>
 </html>
