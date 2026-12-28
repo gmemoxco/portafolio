@@ -27,7 +27,7 @@ Abre `index.html` con doble clic. También funciona con la extensión Live Serve
 
 - **Colores:** variables al inicio de `css/styles.css`. El primer bloque es el modo claro y el de `data-theme="dark"`, el oscuro.
 - **Número de WhatsApp:** busca `2206431086` y `220 643 1086` en `index.html` y `js/main.js`. En los enlaces lleva el 52 al inicio.
-- **Después de cambiar estilos o código:** sube el número de `?v=3` en `index.html` y `404.html` para que nadie vea la versión guardada.
+- **Después de cambiar estilos o código:** sube el número de `?v=4` en `index.html` y `404.html` para que nadie vea la versión guardada.
 - **Preguntas del bot:** arreglo `steps` en `js/main.js`.
 - **Agregar algo de otro sitio** (mapa, video, analítica): hay que permitirlo en `Content-Security-Policy`, al inicio de `index.html`.
 - **Dominio o nombre del repositorio:** si cambian, actualiza `gmemoxco.github.io/portafolio` en `index.html` y las rutas `/portafolio/` en `404.html`.

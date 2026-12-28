@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://gmemoxco.github.io/portafolio/" />
     <meta property="og:title" content="Guillermo Aguilar, desarrollador web" />
     <meta property="og:description" content="Páginas web, sistemas a tu medida y bots integrados con IA. Oaxaca de Juárez." />
-    <meta property="og:image" content="https://gmemoxco.github.io/portafolio/img/compartir.png?v=3" />
+    <meta property="og:image" content="https://gmemoxco.github.io/portafolio/img/compartir.png?v=4" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -28,14 +28,14 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#86ccff" />
-    <link rel="icon" href="img/icono-32.png?v=3" sizes="32x32" type="image/png" />
-    <link rel="icon" href="img/icono.svg?v=3" sizes="any" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="img/icono-180.png?v=3" />
+    <link rel="icon" href="img/icono-32.png?v=4" sizes="32x32" type="image/png" />
+    <link rel="icon" href="img/icono.svg?v=4" sizes="any" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/icono-180.png?v=4" />
     <link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin />
     <!-- Va antes de los estilos para que la página no parpadee al abrir en modo oscuro -->
-    <script src="js/tema.js?v=3"></script>
-    <link rel="stylesheet" href="css/styles.css?v=3" />
+    <script src="js/tema.js?v=4"></script>
+    <link rel="stylesheet" href="css/styles.css?v=4" />
   </head>
   <body>
     <div class="menu" id="menu">
@@ -392,45 +392,53 @@
             </p>
           </div>
         </div>
-        <ul class="tiles anim">
-          <li style="--c: var(--p4)">
+        <ul class="tiles wrap anim">
+          <li style="--c: #17398f">
             <svg viewBox="0 0 300 300" aria-hidden="true">
-              <circle cx="150" cy="150" r="108" fill="#1c2f7a" />
-              <path d="M150 56 226 84V148C226 200 192 232 150 250 108 232 74 200 74 148V84Z" fill="#5ad4f0" />
-              <path d="M150 56 226 84V148C226 200 192 232 150 250Z" fill="#35aed0" />
-              <path d="M150 78 206 98V148C206 188 182 212 150 227 118 212 94 188 94 148V98Z" fill="#2348e0" />
+              <!-- Luces de patrulla -->
+              <path class="luz" d="M150 42A108 108 0 0 0 150 258Z" fill="#e0263a" />
+              <path class="luz dos" d="M150 42A108 108 0 0 1 150 258Z" fill="#3f82ff" />
+              <path d="M150 56 226 84V148C226 200 192 232 150 250 108 232 74 200 74 148V84Z" fill="#f5c84c" />
+              <path d="M150 56 226 84V148C226 200 192 232 150 250Z" fill="#cf9a2a" />
+              <path d="M150 78 206 98V148C206 188 182 212 150 227 118 212 94 188 94 148V98Z" fill="#0f2556" />
               <path
                 class="star"
                 d="M150 106 162 135 193 137 169 157 177 187 150 170 123 187 131 157 107 137 138 135Z"
-                fill="#f2f7ff"
+                fill="#ffe08a"
               />
             </svg>
             <h3>Seguridad pública</h3>
           </li>
-          <li style="--c: var(--p2); --t: var(--p1t)">
+          <li style="--c: #85552e">
             <svg viewBox="0 0 300 300" aria-hidden="true">
-              <circle cx="150" cy="150" r="108" fill="#5ad4f0" />
-              <path d="M60 236H252L228 252H84Z" fill="#5a6ad8" />
+              <circle cx="150" cy="150" r="108" fill="#f3e2c9" />
+              <path d="M60 236H252L228 252H84Z" fill="#5c381b" />
               <g class="box">
-                <path d="M150 74 238 112V202L150 244 62 202V112Z" fill="#6f86f5" />
-                <path d="M150 74 238 112 150 152 62 112Z" fill="#c3e6ff" />
-                <path d="M238 112V202L150 244V152Z" fill="#3f57cf" />
-                <path d="M106 93 194 132V166L174 175V141L86 101Z" fill="#2348e0" />
-                <path d="M78 164 118 183V211L78 192Z" fill="#f2f7ff" />
-                <path d="M85 175 111 187M85 184 103 192" stroke="#0a1640" stroke-width="4" />
+                <path d="M150 74 238 112V202L150 244 62 202V112Z" fill="#cf9b64" />
+                <path d="M150 74 238 112 150 152 62 112Z" fill="#e8c391" />
+                <path d="M238 112V202L150 244V152Z" fill="#ad7741" />
+                <path d="M106 93 194 132V166L174 175V141L86 101Z" fill="#fbf3e6" />
+                <path d="M78 164 118 183V211L78 192Z" fill="#ffffff" />
+                <path d="M85 175 111 187M85 184 103 192" stroke="#3b2412" stroke-width="4" />
+                <path
+                  d="M192 200V174M184 183 192 172 200 176M214 190V164M206 173 214 162 222 166"
+                  fill="none"
+                  stroke="#5c381b"
+                  stroke-width="4"
+                />
               </g>
             </svg>
             <h3>Gestión de paquetería</h3>
           </li>
-          <li style="--c: var(--p3)">
+          <li style="--c: #303742">
             <svg viewBox="0 0 300 300" aria-hidden="true">
-              <circle cx="150" cy="150" r="108" fill="#142a85" />
-              <path class="road" d="M28 245H272" stroke="#5ad4f0" stroke-width="7" />
-              <g fill="#c3e6ff" stroke="#070f2e" stroke-width="13">
+              <circle cx="150" cy="150" r="108" fill="#5b6573" />
+              <path class="road" d="M28 245H272" stroke="#f2f7ff" stroke-width="7" />
+              <g fill="#e3e8ee" stroke="#0e1116" stroke-width="13">
                 <circle cx="82" cy="202" r="36" />
                 <circle cx="222" cy="202" r="36" />
               </g>
-              <g fill="none" stroke="#5f86b8" stroke-width="4">
+              <g fill="none" stroke="#8a94a3" stroke-width="4">
                 <path
                   class="w"
                   d="M82 173V231M53 202H111M61.500 181.500 102.500 222.500M61.500 222.500 102.500 181.500"
@@ -440,7 +448,7 @@
                   d="M222 173V231M193 202H251M201.500 181.500 242.500 222.500M201.500 222.500 242.500 181.500"
                 />
               </g>
-              <g fill="#070f2e">
+              <g fill="#0e1116">
                 <circle cx="82" cy="202" r="8" />
                 <circle cx="222" cy="202" r="8" />
               </g>
@@ -453,17 +461,17 @@
                   stroke-linecap="round"
                 />
                 <path d="M120 160H182L172 212H122Z" fill="#f2f7ff" />
-                <path d="M128 174H172M126 186H170M125 198H168" stroke="#8ea6d4" stroke-width="5" />
-                <path d="M150 214H56" stroke="#a5e4f5" stroke-width="10" stroke-linecap="round" />
-                <path d="M128 156C124 128 150 116 194 126L200 148 178 162Z" fill="#5ad4f0" />
-                <path d="M129 148C150 156 180 154 199 145L200 148 178 162 128 156Z" fill="#35aed0" />
-                <path d="M58 134C80 128 108 132 134 142L128 160C104 160 84 156 58 134Z" fill="#070f2e" />
-                <path d="M190 114 166 102" stroke="#070f2e" stroke-width="9" stroke-linecap="round" />
+                <path d="M128 174H172M126 186H170M125 198H168" stroke="#8a94a3" stroke-width="5" />
+                <path d="M150 214H56" stroke="#c3ccd6" stroke-width="10" stroke-linecap="round" />
+                <path d="M128 156C124 128 150 116 194 126L200 148 178 162Z" fill="#e5252f" />
+                <path d="M129 148C150 156 180 154 199 145L200 148 178 162 128 156Z" fill="#a9141f" />
+                <path d="M58 134C80 128 108 132 134 142L128 160C104 160 84 156 58 134Z" fill="#0e1116" />
+                <path d="M190 114 166 102" stroke="#0e1116" stroke-width="9" stroke-linecap="round" />
                 <circle cx="206" cy="124" r="14" fill="#f2f7ff" />
                 <path
                   d="M188 176C204 154 240 152 256 172"
                   fill="none"
-                  stroke="#5ad4f0"
+                  stroke="#e5252f"
                   stroke-width="8"
                   stroke-linecap="round"
                 />
@@ -471,32 +479,32 @@
             </svg>
             <h3>Taller de motocicletas</h3>
           </li>
-          <li style="--c: var(--p1); --t: var(--p1t)">
+          <li style="--c: #b51f2e">
             <svg viewBox="0 0 300 300" aria-hidden="true">
               <defs>
                 <clipPath id="po"><rect x="76" y="92" width="58" height="126" /></clipPath>
               </defs>
-              <circle cx="150" cy="150" r="108" fill="#8f9fff" />
+              <circle cx="150" cy="150" r="108" fill="#d5e4fa" />
               <rect x="76" y="92" width="58" height="126" fill="#f2f7ff" />
-              <g clip-path="url(#po)" stroke="#2348e0" stroke-width="17">
-                <path
-                  class="pole"
-                  d="M60 130 150 76M60 178 150 124M60 226 150 172M60 274 150 220M60 322 150 268"
-                />
+              <g clip-path="url(#po)" stroke-width="17">
+                <g class="pole">
+                  <path stroke="#d3202f" d="M60 130 150 76M60 226 150 172M60 322 150 268M60 418 150 364" />
+                  <path stroke="#1f55c9" d="M60 178 150 124M60 274 150 220M60 370 150 316" />
+                </g>
               </g>
-              <path d="M116 92H134V218H116Z" fill="#0a1640" opacity=".18" />
-              <path d="M66 78H144V96H66ZM66 214H144V232H66Z" fill="#0a1640" />
-              <circle cx="105" cy="64" r="17" fill="#0a1640" />
-              <path d="M88 232H122V250H88Z" fill="#0a1640" />
+              <path d="M116 92H134V218H116Z" fill="#13254f" opacity=".18" />
+              <path d="M66 78H144V96H66ZM66 214H144V232H66Z" fill="#13254f" />
+              <circle cx="105" cy="64" r="17" fill="#13254f" />
+              <path d="M88 232H122V250H88Z" fill="#13254f" />
               <g class="cutl">
-                <path d="M176 74 220 188 206 194Z" fill="#f2f7ff" />
-                <circle cx="226" cy="210" r="19" fill="none" stroke="#2348e0" stroke-width="10" />
+                <path d="M176 74 220 188 206 194Z" fill="#5d6b82" />
+                <circle cx="226" cy="210" r="19" fill="none" stroke="#d3202f" stroke-width="10" />
               </g>
               <g class="cutr">
-                <path d="M234 74 190 188 204 194Z" fill="#d3e2ff" />
-                <circle cx="184" cy="210" r="19" fill="none" stroke="#2348e0" stroke-width="10" />
+                <path d="M234 74 190 188 204 194Z" fill="#8795ab" />
+                <circle cx="184" cy="210" r="19" fill="none" stroke="#d3202f" stroke-width="10" />
               </g>
-              <circle cx="205" cy="152" r="6" fill="#0a1640" />
+              <circle cx="205" cy="152" r="6" fill="#13254f" />
             </svg>
             <h3>Barberías</h3>
           </li>
@@ -585,7 +593,7 @@
       </div>
     </footer>
 
-    <script src="js/main.js?v=3"></script>
-    <script src="js/demos.js?v=3"></script>
+    <script src="js/main.js?v=4"></script>
+    <script src="js/demos.js?v=4"></script>
   </body>
 </html>

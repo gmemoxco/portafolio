@@ -1485,14 +1485,17 @@ nav a:hover {
 .done .head {
   margin: 0;
 }
-.tiles {
+/* Cada giro lleva los colores que lo identifican: patrulla, cartón, taller y poste de barbero */
+.done .tiles {
   list-style: none;
-  margin: 0;
-  padding: 0;
+  margin-block: 0;
+  padding-block: 0 clamp(56px, 8vw, 96px);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
 }
 .tiles li {
+  border-radius: 28px;
   background: var(--c);
   color: var(--t, #fff);
   display: grid;
@@ -1517,6 +1520,17 @@ nav a:hover {
 }
 .tiles li:hover svg {
   transform: scale(1.07);
+}
+.luz {
+  animation: luz 2.8s ease-in-out infinite;
+}
+.luz.dos {
+  animation-delay: -1.4s;
+}
+@keyframes luz {
+  50% {
+    opacity: 0.35;
+  }
 }
 .star {
   transform-origin: 150px 150px;
@@ -1569,11 +1583,11 @@ nav a:hover {
   }
 }
 .pole {
-  animation: pole 1.8s linear infinite;
+  animation: pole 3.6s linear infinite;
 }
 @keyframes pole {
   to {
-    transform: translateY(-48px);
+    transform: translateY(-96px);
   }
 }
 .cutl,
@@ -1595,13 +1609,16 @@ nav a:hover {
   }
 }
 @media (max-width: 900px) {
-  .tiles {
+  .done .tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 480px) {
   .tiles h3 {
     font-size: 15px;
+  }
+  .done .tiles {
+    gap: 12px;
   }
 }
 
