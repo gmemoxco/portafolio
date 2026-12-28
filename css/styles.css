@@ -19,69 +19,84 @@
 }
 
 /* ===== Base ===== */
-/* Cempasúchil, grana cochinilla y las grecas de Mitla leídas como pixeles */
+/* Azul cielo, añil y las grecas de Mitla leídas como pixeles */
 :root {
   color-scheme: light;
   --bg: #fff;
-  --ink: #3b0820;
-  --soft: #75435a;
-  --sky: #ffb52e;
-  --sky2: #ffd98a;
-  --sun: #fff3d1;
-  --cta: #3b0820;
+  --ink: #0a1640;
+  --soft: #4a5a85;
+  --sky: #86ccff;
+  --sky2: #d9efff;
+  --sun: #f6fcff;
+  --cta: #0a1640;
   --ctat: #fff;
-  --m1: #ff9440;
-  --m2: #ee5a38;
-  --m3: #c4124a;
-  --red: #c4124a;
-  --gold: #ffb52e;
-  --wine: #3b0820;
-  --field: #ffe9cf;
-  --line: #efcfb8;
-  --how: #ffb52e;
-  --howt: #3b0820;
-  --chat: #fff6ea;
-  --chatt: #3b0820;
+  --m1: #9db4ff;
+  --m2: #5f7cf5;
+  --m3: #2348e0;
+  --red: #2348e0;
+  --gold: #5ad4f0;
+  --wine: #0a1640;
+  --sys: #5ad4f0;
+  --syst: #0a1640;
+  --p1: #c3e6ff;
+  --p1t: #0a1640;
+  --p2: #8f9fff;
+  --p3: #2348e0;
+  --p4: #0a1640;
+  --field: #e3edff;
+  --line: #c5d3ee;
+  --how: #5ad4f0;
+  --howt: #0a1640;
+  --chat: #f2f7ff;
+  --chatt: #0a1640;
   --bub: #ffffff;
   --opt: #ffffff;
-  --optb: #c4124a;
-  --optt: #a30d3b;
-  --opth: #ffe3d6;
-  --ph: #7a5564;
-  --dot: #c4124a;
+  --optb: #2348e0;
+  --optt: #1a37b5;
+  --opth: #dce7ff;
+  --ph: #56658c;
+  --dot: #2348e0;
   /* Color de la barra del navegador. Sin animación: Safari en iPhone solo lo lee al momento del cambio */
-  --bar: #ffb52e;
+  --bar: #86ccff;
   /* Al cambiar de modo, los colores pasan de día a noche poco a poco */
-  transition-property: --bg, --ink, --soft, --sky, --sky2, --sun, --cta, --ctat, --m1, --m2, --m3, --field, --line, --how, --howt, --chat, --chatt, --bub, --opt, --optb, --optt, --opth, --ph, --dot;
+  transition-property: --bg, --ink, --soft, --sky, --sky2, --sun, --cta, --ctat, --m1, --m2, --m3, --red, --sys, --syst, --p1, --p1t, --p2, --p3, --p4, --field, --line, --how, --howt, --chat, --chatt, --bub, --opt, --optb, --optt, --opth, --ph, --dot;
   transition-duration: 0.7s;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bar: #2e0719;
-  --bg: #1f0711;
-  --ink: #ffeede;
-  --soft: #dcb3b4;
-  --sky: #2e0719;
-  --sky2: #7d1738;
-  --sun: #b03045;
-  --cta: #ffb52e;
-  --ctat: #3b0820;
-  --m1: #7d1a3a;
-  --m2: #5c1030;
-  --m3: #380820;
-  --field: #320c1d;
-  --line: #5a2338;
-  --how: #5c1030;
-  --howt: #ffeede;
-  --chat: #260a18;
-  --chatt: #ffeede;
-  --bub: #4d1832;
-  --opt: #260a18;
-  --optb: #d9466f;
-  --optt: #ffc4d0;
-  --opth: #4d1832;
-  --ph: #c99aa8;
-  --dot: #ff7f9f;
+  --bar: #050d2b;
+  --bg: #050d2b;
+  --ink: #e9f0ff;
+  --soft: #a3b3d9;
+  --sky: #050d2b;
+  --sky2: #0f2560;
+  --sun: #3a5bb8;
+  --cta: #5ad4f0;
+  --ctat: #0a1640;
+  --m1: #142a66;
+  --m2: #0f2158;
+  --m3: #0a1740;
+  --red: #1a35ad;
+  --sys: #0f3563;
+  --syst: #e9f0ff;
+  --p1: #24457f;
+  --p1t: #e9f0ff;
+  --p2: #2b3a94;
+  --p3: #1a35ad;
+  --p4: #0f2060;
+  --field: #0a1740;
+  --line: #223469;
+  --how: #081236;
+  --howt: #e9f0ff;
+  --chat: #081236;
+  --chatt: #e9f0ff;
+  --bub: #15234f;
+  --opt: #081236;
+  --optb: #5b7cff;
+  --optt: #c5d3ff;
+  --opth: #15234f;
+  --ph: #8fa0cc;
+  --dot: #7d9bff;
 }
 /* Registrar cada color permite animarlo */
 @property --bg {
@@ -92,32 +107,32 @@
 @property --ink {
   syntax: "<color>";
   inherits: true;
-  initial-value: #3b0820;
+  initial-value: #0a1640;
 }
 @property --soft {
   syntax: "<color>";
   inherits: true;
-  initial-value: #75435a;
+  initial-value: #4a5a85;
 }
 @property --sky {
   syntax: "<color>";
   inherits: true;
-  initial-value: #ffb52e;
+  initial-value: #86ccff;
 }
 @property --sky2 {
   syntax: "<color>";
   inherits: true;
-  initial-value: #ffd98a;
+  initial-value: #d9efff;
 }
 @property --sun {
   syntax: "<color>";
   inherits: true;
-  initial-value: #fff3d1;
+  initial-value: #f6fcff;
 }
 @property --cta {
   syntax: "<color>";
   inherits: true;
-  initial-value: #3b0820;
+  initial-value: #0a1640;
 }
 @property --ctat {
   syntax: "<color>";
@@ -127,47 +142,87 @@
 @property --m1 {
   syntax: "<color>";
   inherits: true;
-  initial-value: #ff9440;
+  initial-value: #9db4ff;
 }
 @property --m2 {
   syntax: "<color>";
   inherits: true;
-  initial-value: #ee5a38;
+  initial-value: #5f7cf5;
 }
 @property --m3 {
   syntax: "<color>";
   inherits: true;
-  initial-value: #c4124a;
+  initial-value: #2348e0;
+}
+@property --red {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #2348e0;
+}
+@property --sys {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #5ad4f0;
+}
+@property --syst {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0a1640;
+}
+@property --p1 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #c3e6ff;
+}
+@property --p1t {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0a1640;
+}
+@property --p2 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #8f9fff;
+}
+@property --p3 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #2348e0;
+}
+@property --p4 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0a1640;
 }
 @property --field {
   syntax: "<color>";
   inherits: true;
-  initial-value: #ffe9cf;
+  initial-value: #e3edff;
 }
 @property --line {
   syntax: "<color>";
   inherits: true;
-  initial-value: #efcfb8;
+  initial-value: #c5d3ee;
 }
 @property --how {
   syntax: "<color>";
   inherits: true;
-  initial-value: #ffb52e;
+  initial-value: #5ad4f0;
 }
 @property --howt {
   syntax: "<color>";
   inherits: true;
-  initial-value: #3b0820;
+  initial-value: #0a1640;
 }
 @property --chat {
   syntax: "<color>";
   inherits: true;
-  initial-value: #fff6ea;
+  initial-value: #f2f7ff;
 }
 @property --chatt {
   syntax: "<color>";
   inherits: true;
-  initial-value: #3b0820;
+  initial-value: #0a1640;
 }
 @property --bub {
   syntax: "<color>";
@@ -182,27 +237,27 @@
 @property --optb {
   syntax: "<color>";
   inherits: true;
-  initial-value: #c4124a;
+  initial-value: #2348e0;
 }
 @property --optt {
   syntax: "<color>";
   inherits: true;
-  initial-value: #a30d3b;
+  initial-value: #1a37b5;
 }
 @property --opth {
   syntax: "<color>";
   inherits: true;
-  initial-value: #ffe3d6;
+  initial-value: #dce7ff;
 }
 @property --ph {
   syntax: "<color>";
   inherits: true;
-  initial-value: #7a5564;
+  initial-value: #56658c;
 }
 @property --dot {
   syntax: "<color>";
   inherits: true;
-  initial-value: #c4124a;
+  initial-value: #2348e0;
 }
 * {
   box-sizing: border-box;
@@ -213,7 +268,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 0;
 }
-/* Safari pinta su barra con el color del body: va amarillo de día y vino de noche. El fondo normal lo pone el contenido */
+/* Safari pinta su barra con el color del body: va azul cielo de día y azul noche de noche. El fondo normal lo pone el contenido */
 main,
 footer {
   background: var(--bg);
@@ -275,7 +330,7 @@ a {
   color: #fff;
 }
 .btn:hover {
-  background: #5d1235;
+  background: #1a2c6b;
 }
 :focus-visible {
   outline: 3px solid currentColor;
@@ -355,10 +410,10 @@ nav a {
   z-index: -1;
   inset: 2px -20px;
   border-radius: 99px;
-  background: #2a0617;
+  background: #070f2e;
   box-shadow:
-    inset 0 0 0 2px #7a3050,
-    0 10px 24px #3b082059;
+    inset 0 0 0 2px #2f4690,
+    0 10px 24px #0a164059;
   opacity: 0;
   transform: translateY(-26px) scale(0.94);
   transition:
@@ -380,10 +435,10 @@ nav a {
 }
 .menu.on b,
 .menu.on a {
-  color: #fff6ea;
+  color: #f2f7ff;
 }
 .menu.on a[aria-current] {
-  color: #3b0820;
+  color: #0a1640;
 }
 /* Escalerita para volver arriba: solo en celular, donde el nombre se esconde */
 .menu .up {
@@ -411,7 +466,7 @@ nav a {
     transform 0.2s;
 }
 .menu.on .tema {
-  color: #fff6ea;
+  color: #f2f7ff;
 }
 /* Solo con ratón: en celular el círculo se quedaba marcado después de tocar */
 @media (hover: hover) {
@@ -441,7 +496,7 @@ nav a {
   opacity: 1;
   transform: none;
 }
-/* Cápsula dorada que se desliza a la sección que se está viendo */
+/* Cápsula celeste que se desliza a la sección que se está viendo */
 .mark {
   position: absolute;
   left: 0;
@@ -525,12 +580,12 @@ nav a:hover {
   max-width: 42ch;
 }
 .phone {
-  background: #2a0617;
+  background: #070f2e;
   border-radius: 44px;
   padding: 10px;
   box-shadow:
-    inset 0 0 0 2px #7a3050,
-    18px 22px 0 #3b082038;
+    inset 0 0 0 2px #2f4690,
+    18px 22px 0 #0a164038;
   color: var(--chatt);
 }
 .scr {
@@ -546,7 +601,7 @@ nav a:hover {
   align-items: center;
   gap: 12px;
   padding: 16px 18px 13px;
-  background: #c4124a;
+  background: var(--red);
   color: #fff;
   line-height: 1.25;
 }
@@ -578,8 +633,8 @@ nav a:hover {
   overflow-wrap: anywhere;
 }
 .log .me {
-  background: #ffcf73;
-  color: #3b0820;
+  background: #a5e4f5;
+  color: #0a1640;
   align-self: flex-end;
   border-radius: 18px 18px 5px;
 }
@@ -645,7 +700,7 @@ nav a:hover {
   background: var(--opth);
 }
 .ops a {
-  background: #c4124a;
+  background: #2348e0;
   color: #fff;
   font-weight: 700;
 }
@@ -688,7 +743,7 @@ nav a:hover {
   opacity: 1;
 }
 .stars {
-  fill: #ffe9cf;
+  fill: #dfeaff;
 }
 .stars > rect,
 .stars > path {
@@ -952,7 +1007,7 @@ nav a:hover {
   font:
     500 19px/1.25 Unbounded,
     sans-serif;
-  color: #ffcf73;
+  color: #a5e4f5;
 }
 .vow dd {
   font:
@@ -1066,8 +1121,8 @@ nav a:hover {
   grid-template-rows: auto 1fr;
 }
 .sys {
-  background: var(--gold) !important;
-  color: var(--wine) !important;
+  background: var(--sys) !important;
+  color: var(--syst) !important;
 }
 .bot {
   background: var(--field) !important;
@@ -1233,7 +1288,7 @@ nav a:hover {
 }
 .how li {
   background: var(--c);
-  color: var(--t, #3b0820);
+  color: var(--t, #0a1640);
   padding: 26px 22px;
   display: grid;
   gap: 10px;
@@ -1320,7 +1375,7 @@ dd {
 
 /* ===== Contacto ===== */
 .end {
-  background: #c4124a;
+  background: var(--red);
   color: #fff;
   position: relative;
 }
@@ -1360,7 +1415,7 @@ dd {
   color: var(--wine);
 }
 .end .btn:hover {
-  background: #ffc65c;
+  background: #8be2f6;
 }
 .end .btn.b {
   background: transparent;
@@ -1368,11 +1423,11 @@ dd {
   box-shadow: inset 0 0 0 2px #fff;
 }
 .end .btn.b:hover {
-  background: #a30d3b;
+  background: #1a37b5;
 }
 .foot {
-  background: #3b0820;
-  color: #ffe9cf;
+  background: #0a1640;
+  color: #dfeaff;
   padding-block: 24px;
   font-size: 16px;
 }

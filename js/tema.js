@@ -17,7 +17,7 @@
     // Se cambia la etiqueta completa: hay versiones de Safari que no notan si solo cambia su valor
     const meta = document.createElement("meta");
     meta.name = "theme-color";
-    meta.content = dark ? "#2e0719" : "#ffb52e";
+    meta.content = dark ? "#050d2b" : "#86ccff";
     document.querySelector('meta[name="theme-color"]').replaceWith(meta);
     document.getElementById("tema")?.setAttribute("aria-pressed", dark);
   };
